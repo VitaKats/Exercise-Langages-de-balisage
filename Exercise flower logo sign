@@ -33,7 +33,7 @@
   </style>
 </head>
 <body>
-  <svg class="logo" viewBox="0 0 210 210" role="img" aria-label="Pinwheel S logo" xmlns="http://www.w3.org/2000/svg">
+  <svg class="logo" viewBox="0 0 210 210" role="img" aria-label="loop logo" xmlns="http://www.w3.org/2000/svg">
     <path d="M70 0 A70 70 0 0 0 70 140 Z"/>
     <path d="M70 70 A70 70 0 0 1 210 70 Z"/>
     <path d="M140 70 A70 70 0 0 1 140 210 Z"/>
